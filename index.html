@@ -16,6 +16,20 @@ body{margin:0;background:var(--gap);color:var(--ink);font:17px/1.5 var(--sans);-
 img{display:block;width:100%;height:auto}
 h1,h2,p{margin:0}
 body:not(.l-en) .en,body:not(.l-ko) .ko,body:not(.l-tr) .tr,body:not(.l-zh) .zh,body:not(.l-ar) .ar{display:none!important}
+body.l-ko .intl{display:none!important}
+.contact .card{text-align:left;max-width:420px;margin:26px auto 0}
+.contact .who{font-size:15px;color:var(--soft)}
+.contact .nm{font:800 24px/1.3 var(--sans);letter-spacing:-.01em}
+.contact .nm small{font:500 15px var(--sans);color:var(--soft);margin-left:8px}
+.contact .ph{font-size:17px;margin-top:2px}
+.contact hr{border:0;height:2px;background:#E8891C;margin:18px 0}
+.contact .co{font:800 18px/1.3 var(--sans);color:#E8891C;margin-bottom:6px}
+.contact .ad{font-size:14.5px;color:var(--ink);line-height:1.55}
+.contact dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:12px 0 0;font-size:15px}
+.contact dt{font-weight:800;color:#E8891C}
+.contact dd{margin:0}
+.contact a{color:var(--link);text-decoration:none}
+.contact a:hover{text-decoration:underline}
 .zh,.zh *{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif!important;font-style:normal!important;letter-spacing:0!important}
 .ar,.ar *{font-family:"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif!important;font-style:normal!important;letter-spacing:0!important}
 .page{max-width:560px;margin:0 auto;background:var(--gap)}
@@ -209,6 +223,29 @@ footer{padding:20px 24px 40px;font-size:12px;color:var(--soft);text-align:center
       <p class="oem tr">OEM · ODM iş birliklerine açığız</p>
 <p class="oem zh">欢迎 OEM · ODM 合作</p>
 <p class="oem ar" dir="rtl">نرحب بشراكات OEM · ODM</p>
+    </div>
+  </section>
+
+  <section class="tile contact" id="contact" aria-label="Contact">
+    <div class="tx" style="padding-bottom:44px">
+      <h2><span class="en">Contact</span><span class="ko">문의</span><span class="tr">İletişim</span><span class="zh">联系我们</span><span class="ar" dir="rtl">تواصل معنا</span></h2>
+      <div class="card ko">
+        <p class="nm">박다은 <small>영업팀 / 대리</small></p>
+        <p class="ph"><a href="tel:+821074724682">010-7472-4682</a></p>
+        <hr>
+        <p class="co">(주) 엔푸드</p>
+        <p class="ad">충북 청주시 청원구 오창읍 각리 1길 86 (오창과학산업단지)</p>
+        <dl><dt>T.</dt><dd><a href="tel:+82432171772">043-217-1772</a></dd><dt>E.</dt><dd><a href="mailto:nfood101@gmail.com">nfood101@gmail.com</a></dd><dt>W.</dt><dd><a href="https://www.nfood101.com" target="_blank" rel="noopener">www.nfood101.com</a></dd></dl>
+      </div>
+      <div class="card intl" dir="ltr" lang="en">
+        <p class="who">Assistant Manager</p>
+        <p class="nm">Ellie Park</p>
+        <p class="ph"><a href="tel:+821074724682">+82-10-7472-4682</a></p>
+        <hr>
+        <p class="co">NFOOD.</p>
+        <p class="ad">(28126) 86, Gangni 1-gil, Ochang-eup, Cheongwon-gu, Cheongju-si, Chungcheongbuk-do, Republic of Korea</p>
+        <dl><dt>T.</dt><dd><a href="tel:+82432171772">+82-43-217-1772</a></dd><dt>E.</dt><dd><a href="mailto:nfood101@gmail.com">nfood101@gmail.com</a></dd><dt>W.</dt><dd><a href="https://www.nfood101.com" target="_blank" rel="noopener">www.nfood101.com</a></dd></dl>
+      </div>
     </div>
   </section>
 </main>
